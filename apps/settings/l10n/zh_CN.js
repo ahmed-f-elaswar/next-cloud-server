@@ -853,7 +853,7 @@ OC.L10N.register(
     "This community release of Nextcloud is unsupported and instant notifications are unavailable." : "Nextcloud 的此社区版本不受支持，即时通知不可用。",
     "Open documentation" : "打开文档",
     "Use a second factor besides your password to increase security for your account." : "使用除您密码之外的第二种方法来增强您账号的安全性。",
-    "If you use third party applications to connect to Nextcloud, please make sure to create and configure an app password for each before enabling second factor authentication." : "如果您使用第三方应用程序连接到 Nextcloud，请确保在启用双因素身份验证之前为每个应用程序创建和配置应用程序密码。",
+    "If you use third party applications to connect to %s, please make sure to create and configure an app password for each before enabling second factor authentication." : "如果您使用第三方应用程序连接到 %s，请确保在启用双因素身份验证之前为每个应用程序创建和配置应用程序密码。",
     "Could not remove app." : "无法移除应用。",
     "Could not update app." : "无法更新应用。",
     "The new email address is %s" : "新的电子邮件地址是%s",

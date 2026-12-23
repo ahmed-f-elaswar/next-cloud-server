@@ -890,7 +890,7 @@
     "This community release of Nextcloud is unsupported and instant notifications are unavailable." : "Această versiune comunitară a Nextcloud nu beneficiază de suport, iar notificările instantanee nu sunt disponibile.",
     "Open documentation" : "Deschide documentația",
     "Use a second factor besides your password to increase security for your account." : "Folosește un al doilea factor pe lângă parolă pentru a crește securitatea contului.",
-    "If you use third party applications to connect to Nextcloud, please make sure to create and configure an app password for each before enabling second factor authentication." : "Dacă folosești aplicații terțe pentru a te conecta la Nextcloud, asigură-te că ai creat și configurat câte o parolă de aplicație pentru fiecare înainte de a activa autentificarea în doi pași.",
+    "If you use third party applications to connect to %s, please make sure to create and configure an app password for each before enabling second factor authentication." : "Dacă folosești aplicații terțe pentru a te conecta la %s, asigură-te că ai creat și configurat câte o parolă de aplicație pentru fiecare înainte de a activa autentificarea în doi pași.",
     "Could not remove app." : "Aplicația nu a putut fi eliminată.",
     "Could not update app." : "Aplicația nu a putut fi actualizată.",
     "The new email address is %s" : "Adresa de e-mail nouă este %s",

@@ -804,7 +804,7 @@
     "This community release of Nextcloud is unsupported and instant notifications are unavailable." : "Nextcloud نىڭ بۇ مەھەللە تارقىتىلىشى قوللىمايدۇ ، دەرھال ئۇقتۇرۇشنى ئىشلەتكىلى بولمايدۇ.",
     "Open documentation" : "ھۆججەتلەرنى ئېچىڭ",
     "Use a second factor besides your password to increase security for your account." : "ھېساباتىڭىزنىڭ بىخەتەرلىكىنى ئاشۇرۇش ئۈچۈن پارولىڭىزدىن باشقا ئىككىنچى ئامىلنى ئىشلىتىڭ.",
-    "If you use third party applications to connect to Nextcloud, please make sure to create and configure an app password for each before enabling second factor authentication." : "Nextcloud غا ئۇلىنىش ئۈچۈن ئۈچىنچى تەرەپ قوللىنىشچان پروگراممىلىرىنى ئىشلەتسىڭىز ، ئىككىنچى ئامىل دەلىللەشنى قوزغىتىشتىن بۇرۇن ھەر بىرسىگە ئەپ پارولى قۇرۇش ۋە تەڭشەشنى جەزملەشتۈرۈڭ.",
+    "If you use third party applications to connect to %s, please make sure to create and configure an app password for each before enabling second factor authentication." : "%s غا ئۇلىنىش ئۈچۈن ئۈچىنچى تەرەپ قوللىنىشچان پروگراممىلىرىنى ئىشلەتسىڭىز ، ئىككىنچى ئامىل دەلىللەشنى قوزغىتىشتىن بۇرۇن ھەر بىرسىگە ئەپ پارولى قۇرۇش ۋە تەڭشەشنى جەزملەشتۈرۈڭ.",
     "Could not remove app." : "ئەپنى ئۆچۈرۈگىلى بولمىدى.",
     "Could not update app." : "ئەپنى يېڭىلىيالمىدى.",
     "The new email address is %s" : "يېڭى ئېلېكترونلۇق خەت ئادرىرسىڭىز بولسا %s",

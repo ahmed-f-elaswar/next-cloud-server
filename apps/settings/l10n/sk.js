@@ -923,7 +923,7 @@ OC.L10N.register(
     "This community release of Nextcloud is unsupported and instant notifications are unavailable." : "Toto komunitné vydanie Nextcloudu nie je podporované a okamžité upozornenia nie sú dostupné.",
     "Open documentation" : "Otvoriť dokumentáciu",
     "Use a second factor besides your password to increase security for your account." : "Pre zlepšenie zabezpečenia vášho účtu použite okrem hesla aj druhý faktor.",
-    "If you use third party applications to connect to Nextcloud, please make sure to create and configure an app password for each before enabling second factor authentication." : "Ak na pripojenie k Nextcloudu používate aplikácie tretích strán, pred povolením dvojfaktorového overovania nezabudnite pre každú z nich vytvoriť a nastaviť heslo aplikácie.",
+    "If you use third party applications to connect to %s, please make sure to create and configure an app password for each before enabling second factor authentication." : "Ak na pripojenie k %su používate aplikácie tretích strán, pred povolením dvojfaktorového overovania nezabudnite pre každú z nich vytvoriť a nastaviť heslo aplikácie.",
     "Could not remove app." : "Aplikáciu sa nepodarilo odstrániť.",
     "Could not update app." : "Nepodarilo sa aktualizovať aplikáciu.",
     "The new email address is %s" : "Nová e-mailová adresa je %s",

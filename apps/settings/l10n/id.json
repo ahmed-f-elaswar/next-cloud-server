@@ -884,7 +884,7 @@
     "This community release of Nextcloud is unsupported and instant notifications are unavailable." : "Rilis komunitas Nextcloud ini tidak didukung dan pemberitahuan instan tidak tersedia.",
     "Open documentation" : "Buka dokumentasi",
     "Use a second factor besides your password to increase security for your account." : "Gunakan faktor kedua selain kata sandi Anda untuk meningkatkan keamanan akun Anda.",
-    "If you use third party applications to connect to Nextcloud, please make sure to create and configure an app password for each before enabling second factor authentication." : "Jika Anda menggunakan aplikasi pihak ketiga untuk terhubung ke Nextcloud, pastikan untuk membuat dan mengonfigurasi kata sandi aplikasi untuk masing-masing sebelum mengaktifkan autentikasi faktor kedua.",
+    "If you use third party applications to connect to %s, please make sure to create and configure an app password for each before enabling second factor authentication." : "Jika Anda menggunakan aplikasi pihak ketiga untuk terhubung ke %s, pastikan untuk membuat dan mengonfigurasi kata sandi aplikasi untuk masing-masing sebelum mengaktifkan autentikasi faktor kedua.",
     "Could not remove app." : "Tidak dapat hapus aplikasi.",
     "Could not update app." : "Tidak dapat perbarui aplikasi.",
     "The new email address is %s" : "Alamat email barunya yaitu %s",

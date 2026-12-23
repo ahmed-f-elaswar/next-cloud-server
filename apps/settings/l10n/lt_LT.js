@@ -873,7 +873,7 @@ OC.L10N.register(
     "This community release of Nextcloud is unsupported and instant notifications are unavailable." : "Ši „Nextcloud“ bendruomenės versija nepalaikoma ir momentiniai pranešimai nepasiekiami.",
     "Open documentation" : "Atverti dokumentaciją",
     "Use a second factor besides your password to increase security for your account." : "Be savo slaptažodžio naudokite ir antrąjį faktorių, kad padidintumėte savo paskyros saugumą.",
-    "If you use third party applications to connect to Nextcloud, please make sure to create and configure an app password for each before enabling second factor authentication." : "Jei prisijungimui prie „Nextcloud“ naudojate trečiųjų šalių programėles, prieš įjungdami antrojo faktoriaus autentifikavimą, būtinai sukurkite ir sukonfigūruokite kiekvienos programėlės slaptažodį.",
+    "If you use third party applications to connect to %s, please make sure to create and configure an app password for each before enabling second factor authentication." : "Jei prisijungimui prie „%s“ naudojate trečiųjų šalių programėles, prieš įjungdami antrojo faktoriaus autentifikavimą, būtinai sukurkite ir sukonfigūruokite kiekvienos programėlės slaptažodį.",
     "Could not remove app." : "Nepavyko pašalinti programėlės.",
     "Could not update app." : "Nepavyko atnaujinti programėlės.",
     "The new email address is %s" : "Naujasis el. pašto adresas yra %s",

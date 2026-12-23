@@ -917,7 +917,7 @@ OC.L10N.register(
     "This community release of Nextcloud is unsupported and instant notifications are unavailable." : "Ní thacaítear leis an scaoileadh pobail seo de Nextcloud agus níl fógraí meandracha ar fáil.",
     "Open documentation" : "Doiciméadú oscailte",
     "Use a second factor besides your password to increase security for your account." : "Úsáid fachtóir eile seachas do phasfhocal chun slándáil do chuntais a mhéadú.",
-    "If you use third party applications to connect to Nextcloud, please make sure to create and configure an app password for each before enabling second factor authentication." : "Má úsáideann tú feidhmchláir tríú páirtí chun nascadh le Nextcloud, déan cinnte le do thoil pasfhocal aipe a chruthú agus a chumrú le haghaidh gach ceann acu sula gceadaítear fíordheimhniú dara fachtóir.",
+    "If you use third party applications to connect to %s, please make sure to create and configure an app password for each before enabling second factor authentication." : "Má úsáideann tú feidhmchláir tríú páirtí chun nascadh le %s, déan cinnte le do thoil pasfhocal aipe a chruthú agus a chumrú le haghaidh gach ceann acu sula gceadaítear fíordheimhniú dara fachtóir.",
     "Could not remove app." : "Níorbh fhéidir an aip a bhaint.",
     "Could not update app." : "Níorbh fhéidir an aip a nuashonrú.",
     "The new email address is %s" : "Is é an seoladh ríomhphoist nua%s",

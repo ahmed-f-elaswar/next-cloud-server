@@ -843,7 +843,7 @@ OC.L10N.register(
     "This community release of Nextcloud is unsupported and instant notifications are unavailable." : "Esta edición comunitaria de Nextcloud non é compatíbel e as notificacións instantáneas non están dispoñíbeis.",
     "Open documentation" : "Abrir a documentación",
     "Use a second factor besides your password to increase security for your account." : "Empregue un segundo factor ademais do seu contrasinal para aumentar a seguranza da súa conta.",
-    "If you use third party applications to connect to Nextcloud, please make sure to create and configure an app password for each before enabling second factor authentication." : "  Se usa aplicacións de terceiros para conectarse a Nextcloud, asegúrese de crear e configurar un contrasinal de aplicación para cada unha antes de activar o segundo factor de autenticación.",
+    "If you use third party applications to connect to %s, please make sure to create and configure an app password for each before enabling second factor authentication." : "  Se usa aplicacións de terceiros para conectarse a %s, asegúrese de crear e configurar un contrasinal de aplicación para cada unha antes de activar o segundo factor de autenticación.",
     "Could not remove app." : "Non foi posíbel retirar a aplicación.",
     "Could not update app." : "Non foi posíbel actualizar a aplicación.",
     "The new email address is %s" : "O novo enderezo de correo é %s",

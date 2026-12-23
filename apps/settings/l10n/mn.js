@@ -889,7 +889,7 @@ OC.L10N.register(
     "This community release of Nextcloud is unsupported and instant notifications are unavailable." : "Nextcloud-ийн энэ хамтын нийгэмлэгийн хувилбар дэмжлэггүй бөгөөд шуурхай мэдэгдлүүд боломжгүй.",
     "Open documentation" : "бичиг баримт нээх",
     "Use a second factor besides your password to increase security for your account." : "Бүртгэлийнхээ аюулгүй байдлыг нэмэгдүүлэхийн тулд нууц үгийнхээ зэрэгцээ хоёр дахь хүчин зүйлийг ашиглана уу.",
-    "If you use third party applications to connect to Nextcloud, please make sure to create and configure an app password for each before enabling second factor authentication." : "Хэрэв та Nextcloud руу холбогдохдоо гуравдагч аппууд ашигладаг бол хоёр дахь хүчин зүйлийн нэвтрэлтийг идэвхжүүлэхээсээ өмнө тус бүрт апп нууц үг үүсгэж тохируулна уу.",
+    "If you use third party applications to connect to %s, please make sure to create and configure an app password for each before enabling second factor authentication." : "Хэрэв та %s руу холбогдохдоо гуравдагч аппууд ашигладаг бол хоёр дахь хүчин зүйлийн нэвтрэлтийг идэвхжүүлэхээсээ өмнө тус бүрт апп нууц үг үүсгэж тохируулна уу.",
     "Could not remove app." : "Апп устгах боломжгүй.",
     "Could not update app." : "Апп шинэчлэх боломжгүй.",
     "The new email address is %s" : "Шинэ и-мэйл хаяг %s",

@@ -800,7 +800,7 @@ OC.L10N.register(
     "This community release of Nextcloud is unsupported and instant notifications are unavailable." : "This community release of Nextcloud is unsupported and instant notifications are unavailable.",
     "Open documentation" : "Open documentation",
     "Use a second factor besides your password to increase security for your account." : "Use a second factor besides your password to increase security for your account.",
-    "If you use third party applications to connect to Nextcloud, please make sure to create and configure an app password for each before enabling second factor authentication." : "If you use third party applications to connect to Nextcloud, please make sure to create and configure an app password for each before enabling second factor authentication.",
+    "If you use third party applications to connect to %s, please make sure to create and configure an app password for each before enabling second factor authentication." : "If you use third party applications to connect to %s, please make sure to create and configure an app password for each before enabling second factor authentication.",
     "Could not remove app." : "Could not remove app.",
     "Could not update app." : "Could not update app.",
     "The new email address is %s" : "The new email address is %s",

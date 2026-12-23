@@ -786,7 +786,7 @@ OC.L10N.register(
     "This community release of Nextcloud is unsupported and instant notifications are unavailable." : "Denne community-utgaven av NextCloud er ikke understøttet og umiddelbare varsler er derfor ikke tilgjengelig. ",
     "Open documentation" : "Åpne dokumentasjonen",
     "Use a second factor besides your password to increase security for your account." : "Bruk en annen faktor i tillegg til passordet ditt for å øke sikkerheten for kontoen din.",
-    "If you use third party applications to connect to Nextcloud, please make sure to create and configure an app password for each before enabling second factor authentication." : "Hvis du bruker tredjepartsapplikasjoner for å koble til Nextcloud, må du sørge for å opprette og konfigurere et app-passord for hver før du aktiverer tofaktorautentisering.",
+    "If you use third party applications to connect to %s, please make sure to create and configure an app password for each before enabling second factor authentication." : "Hvis du bruker tredjepartsapplikasjoner for å koble til %s, må du sørge for å opprette og konfigurere et app-passord for hver før du aktiverer tofaktorautentisering.",
     "Could not remove app." : "Kunne ikke fjerne appen.",
     "Could not update app." : "Kunne ikke oppdatere appen.",
     "The new email address is %s" : "Den nye e-postadressen er %s",

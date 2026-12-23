@@ -917,7 +917,7 @@ OC.L10N.register(
     "This community release of Nextcloud is unsupported and instant notifications are unavailable." : "不支援 Nextcloud 的這個社群版本，且即時通知不可用。",
     "Open documentation" : "開啟使用手冊",
     "Use a second factor besides your password to increase security for your account." : "使用密碼以外的第二因數來增強您帳戶的安全性。",
-    "If you use third party applications to connect to Nextcloud, please make sure to create and configure an app password for each before enabling second factor authentication." : "如果您使用第三方應用程式來連線到 Nextcloud，請確保在啟用雙重認證前為每個應用程式設定應用程式密碼。",
+    "If you use third party applications to connect to %s, please make sure to create and configure an app password for each before enabling second factor authentication." : "如果您使用第三方應用程式來連線到 %s，請確保在啟用雙重認證前為每個應用程式設定應用程式密碼。",
     "Could not remove app." : "無法移除應用程式。",
     "Could not update app." : "無法更新應用程式。",
     "The new email address is %s" : "新的電郵地址為 %s",

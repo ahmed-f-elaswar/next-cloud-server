@@ -923,7 +923,7 @@ OC.L10N.register(
     "This community release of Nextcloud is unsupported and instant notifications are unavailable." : "Denne fællesskabsudgivelse af Nextcloud er ikke understøttet, og øjeblikkelige notifikationer er ikke tilgængelige.",
     "Open documentation" : "Åbn dokumentation",
     "Use a second factor besides your password to increase security for your account." : "Brug en anden faktor ud over din adgangskode for at øge sikkerheden på din konto.",
-    "If you use third party applications to connect to Nextcloud, please make sure to create and configure an app password for each before enabling second factor authentication." : "Hvis du bruger apps fra tredjepart til at forbinde til Nextcloud, så sørg for at oprette og konfigurere en app-adgangskode til hver af dem, før du slår to-faktor-godkendelse til.",
+    "If you use third party applications to connect to %s, please make sure to create and configure an app password for each before enabling second factor authentication." : "Hvis du bruger apps fra tredjepart til at forbinde til %s, så sørg for at oprette og konfigurere en app-adgangskode til hver af dem, før du slår to-faktor-godkendelse til.",
     "Could not remove app." : "Kunne ikke fjerne app.",
     "Could not update app." : "Kunne ikke opdatere app.",
     "The new email address is %s" : "Den nye e-mailadresse er %s",

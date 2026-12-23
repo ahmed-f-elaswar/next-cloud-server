@@ -921,7 +921,7 @@
     "This community release of Nextcloud is unsupported and instant notifications are unavailable." : "Den här communityversionen av Nextcloud saknar support och direktaviseringar är inte tillgängliga.",
     "Open documentation" : "Öppna dokumentationen",
     "Use a second factor besides your password to increase security for your account." : "Använd en andra faktor utöver ditt lösenord för att öka säkerheten för ditt konto.",
-    "If you use third party applications to connect to Nextcloud, please make sure to create and configure an app password for each before enabling second factor authentication." : "Om du använder tredjepartsappar för att ansluta till Nextcloud ska du skapa och konfigurera ett applösenord för var och en innan tvåfaktorautentisering aktiveras.",
+    "If you use third party applications to connect to %s, please make sure to create and configure an app password for each before enabling second factor authentication." : "Om du använder tredjepartsappar för att ansluta till %s ska du skapa och konfigurera ett applösenord för var och en innan tvåfaktorautentisering aktiveras.",
     "Could not remove app." : "Det gick inte att ta bort appen.",
     "Could not update app." : "Det gick inte att uppdatera appen.",
     "The new email address is %s" : "Den nya e-postadressen är %s",

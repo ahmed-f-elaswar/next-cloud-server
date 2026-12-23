@@ -923,7 +923,7 @@ OC.L10N.register(
     "This community release of Nextcloud is unsupported and instant notifications are unavailable." : "Это неподдерживаемая сборка сообщества Nextcloud, в которой отключены моментальные уведомления.",
     "Open documentation" : "Открыть документацию",
     "Use a second factor besides your password to increase security for your account." : "Для большей безопасности учётной записи используйте помимо пароля второй фактор.",
-    "If you use third party applications to connect to Nextcloud, please make sure to create and configure an app password for each before enabling second factor authentication." : "Если вы подключаетесь к Nextcloud из сторонних приложений, перед включением двухфакторной аутентификации создайте и настройте пароль приложения для каждого из них.",
+    "If you use third party applications to connect to %s, please make sure to create and configure an app password for each before enabling second factor authentication." : "Если вы подключаетесь к %s из сторонних приложений, перед включением двухфакторной аутентификации создайте и настройте пароль приложения для каждого из них.",
     "Could not remove app." : "Не удалось удалить приложение.",
     "Could not update app." : "Не удалось обновить приложение.",
     "The new email address is %s" : "Новый адрес электронной почты: %s.",
