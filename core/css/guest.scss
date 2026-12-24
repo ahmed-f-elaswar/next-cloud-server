@@ -847,6 +847,9 @@ a.legal {
 .guest-box, .body-login-container {
 	// Ensure the maxcontrast color is set for the background
 	--color-text-maxcontrast: var(--color-text-maxcontrast-background-blur, var(--color-main-text));
+	// PeerMind: error text on the translucent panel in the theme's error text colour, which keeps
+	// 7:1 (WCAG AAA) where the element red does not
+	--color-text-error: var(--color-error-text);
 	color: var(--color-main-text);
 	background-color: var(--color-main-background-blur);
 	padding: calc(3 * var(--default-grid-baseline));
