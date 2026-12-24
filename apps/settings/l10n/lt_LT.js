@@ -640,7 +640,7 @@ OC.L10N.register(
     "Please note that it can take up to 24 hours for your profile picture to be updated everywhere." : "Turėkite omenyje, kad gali praeiti iki 24 valandų, kol jūsų profilis bus visur atnaujintas.",
     "Your profile picture" : "Jūsų profilio paveikslėlis",
     "Upload profile picture" : "Įkelti profilio paveikslėlį",
-    "Choose from Nextcloud Files" : "Pasirinkite iš „Nextcloud Failai“",
+    "Choose from {productName} Files" : "Pasirinkite iš „{productName} Failai“",
     "Delete picture" : "Ištrinti paveikslėlį",
     "The file must be a PNG or JPG" : "Failas privalo būti PNG ar JPG tipo",
     "Picture provided by original account" : "Paveikslėlis gautas iš pagrindinės paskyros",

@@ -332,7 +332,7 @@
     "Please note that it can take up to 24 hours for your profile picture to be updated everywhere." : "Ota huomioon, että profiilikuvasi päivittyminen kaikkialle saattaa kestää jopa 24 tuntia.",
     "Your profile picture" : "Profiilikuvasi",
     "Upload profile picture" : "Lähetä profiilikuva",
-    "Choose from Nextcloud Files" : "Valitse Nextcloud Tiedostoista",
+    "Choose from {productName} Files" : "Valitse {productName} Tiedostoista",
     "Delete picture" : "Poista kuva",
     "The file must be a PNG or JPG" : "Tiedoston tulee olla PNG tai JPG",
     "Picture provided by original account" : "Kuvan tarjoaa alkuperäinen tili",

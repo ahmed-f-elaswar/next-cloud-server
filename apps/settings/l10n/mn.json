@@ -647,7 +647,7 @@
     "Please note that it can take up to 24 hours for your profile picture to be updated everywhere." : "Профайлын зургийг хаа сайгүй шинэчлэхэд 24 цаг хүртэл хугацаа шаардагдаж болохыг анхаарна уу.",
     "Your profile picture" : "Таны профайлын зураг",
     "Upload profile picture" : "Профайлын зураг оруулах",
-    "Choose from Nextcloud Files" : "Nextcloud Files-аас сонгох",
+    "Choose from {productName} Files" : "{productName} Files-аас сонгох",
     "Delete picture" : "Зургийг устгах",
     "The file must be a PNG or JPG" : "Файл PNG эсвэл JPG байх ёстой",
     "Picture provided by original account" : "Анхны бүртгэлээс өгсөн зураг",

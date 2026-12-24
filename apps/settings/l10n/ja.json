@@ -650,7 +650,7 @@
     "Please note that it can take up to 24 hours for your profile picture to be updated everywhere." : "プロフィール写真がすべての場所で更新されるまで、最大 24 時間かかる場合があることに注意してください。",
     "Your profile picture" : "プロフィール画像",
     "Upload profile picture" : "新しいプロフィール画像のアップロード",
-    "Choose from Nextcloud Files" : "Nextcloud Filesから選択",
+    "Choose from {productName} Files" : "{productName} Filesから選択",
     "Delete picture" : "画像を削除",
     "The file must be a PNG or JPG" : "ファイルは PNG または JPG でなければなりません",
     "Picture provided by original account" : "オリジナルのアカウントで提供されている写真",

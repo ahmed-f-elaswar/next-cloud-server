@@ -440,7 +440,7 @@ OC.L10N.register(
     "Please note that it can take up to 24 hours for your profile picture to be updated everywhere." : "Let erop dat het tot 24 uur kan duren voordat je profielaafbeelding overal aangepast is.",
     "Your profile picture" : "Je profielafbeelding",
     "Upload profile picture" : "Upload profielafbeelding",
-    "Choose from Nextcloud Files" : "Selecteer uit Nextcloud Files",
+    "Choose from {productName} Files" : "Selecteer uit {productName} Files",
     "Delete picture" : "Afbeelding verwijderen",
     "The file must be a PNG or JPG" : "Het bestand moet een PNG of JPG bestand zijn",
     "Picture provided by original account" : "Afbeelding is verstrekt door originele account.",

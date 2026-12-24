@@ -665,7 +665,7 @@ OC.L10N.register(
     "Please note that it can take up to 24 hours for your profile picture to be updated everywhere." : "Lütfen profil görselinizin her yerde güncellenmesinin 24 saat kadar sürebileceğini unutmayın.",
     "Your profile picture" : "Profil görseliniz",
     "Upload profile picture" : "Profil görseli yükle",
-    "Choose from Nextcloud Files" : "Nextcloud Dosyalar üzerinden seçin",
+    "Choose from {productName} Files" : "{productName} Dosyalar üzerinden seçin",
     "Delete picture" : "Görseli sil",
     "The file must be a PNG or JPG" : "Dosya PNG ya da JPG biçiminde olmalıdır",
     "Picture provided by original account" : "Görsel özgün hesabınız tarafından sağlanıyor",

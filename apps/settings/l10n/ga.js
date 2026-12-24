@@ -665,7 +665,7 @@ OC.L10N.register(
     "Please note that it can take up to 24 hours for your profile picture to be updated everywhere." : "Tabhair faoi deara go bhféadfadh sé suas le 24 uair an chloig a ghlacadh chun do phictiúr próifíle a nuashonrú i ngach áit.",
     "Your profile picture" : "Do phictiúr próifíle",
     "Upload profile picture" : "Íosluchtaigh pictiúr próifíl",
-    "Choose from Nextcloud Files" : "Roghnaigh ó Chomhaid Nextcloud",
+    "Choose from {productName} Files" : "Roghnaigh ó Chomhaid {productName}",
     "Delete picture" : "Scrios pictiúr",
     "The file must be a PNG or JPG" : "Caithfidh an comhad a bheith ina PNG nó JPG",
     "Picture provided by original account" : "Pictiúr curtha ar fáil ag an mbunchuntas",

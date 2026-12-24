@@ -14,7 +14,8 @@ import NcFormBoxButton from '@nextcloud/vue/components/NcFormBoxButton'
 import NcFormBoxCopyButton from '@nextcloud/vue/components/NcFormBoxCopyButton'
 
 const webDavUrl = generateRemoteUrl('dav/files/' + encodeURIComponent(getCurrentUser()!.uid))
-const webDavDocsUrl = 'https://docs.nextcloud.com/server/stable/go.php?to=user-webdav'
+// The instance's documentation base (Theming docBaseUrl) instead of docs.nextcloud.com.
+const webDavDocsUrl = (window.OC.theme.docPlaceholderUrl as string).replace('PLACEHOLDER', 'user-webdav')
 const appPasswordUrl = generateUrl('/settings/user/security#generate-app-token-section')
 const isTwoFactorEnabled = loadState('files', 'isTwoFactorEnabled', false)
 </script>

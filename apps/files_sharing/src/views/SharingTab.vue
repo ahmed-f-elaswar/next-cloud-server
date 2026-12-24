@@ -236,7 +236,8 @@ import { openShareCreateDialog } from '../services/SharingDialog.ts'
 import { getSharesForNode } from '../services/unifiedShares.ts'
 import { shareWithTitle } from '../utils/SharedWithMe.js'
 
-const productName = window.OC.theme.productName
+// The instance name (PeerMind) rather than the software name.
+const productName = window.OC.theme.name
 
 export default {
 	name: 'SharingTab',

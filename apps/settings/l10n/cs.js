@@ -636,7 +636,7 @@ OC.L10N.register(
     "Please note that it can take up to 24 hours for your profile picture to be updated everywhere." : "Mějte na paměti, že může trvat až 24 hodin, než bude váš profilový obrázek aktualizován všude.",
     "Your profile picture" : "Váš profilový obrázek",
     "Upload profile picture" : "Nahrát profilový obrázek",
-    "Choose from Nextcloud Files" : "Vybrat z Nextcloud souborů",
+    "Choose from {productName} Files" : "Vybrat z {productName} souborů",
     "Delete picture" : "Smazat obrázek",
     "The file must be a PNG or JPG" : "Je třeba, aby soubor by PNG nebo JPG",
     "Picture provided by original account" : "Obrázek poskytovaný původním účtem",

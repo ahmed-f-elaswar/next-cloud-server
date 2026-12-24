@@ -666,7 +666,7 @@
     "Please note that it can take up to 24 hours for your profile picture to be updated everywhere." : "Upozorňujeme, že aktualizácia vášho profilového obrázka na všetkých miestach môže trvať až 24 hodín.",
     "Your profile picture" : "Váš profilový obrázok",
     "Upload profile picture" : "Nahrať profilový obrázok",
-    "Choose from Nextcloud Files" : "Vybrať z Nextcloud Files",
+    "Choose from {productName} Files" : "Vybrať z {productName} Files",
     "Delete picture" : "Odstrániť obrázok",
     "The file must be a PNG or JPG" : "Súbor musí byť vo formáte PNG alebo JPG",
     "Picture provided by original account" : "Obrázok poskytnutý pôvodným účtom",

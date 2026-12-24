@@ -665,7 +665,7 @@ OC.L10N.register(
     "Please note that it can take up to 24 hours for your profile picture to be updated everywhere." : "請注意，您的個人資料圖片最長可能需要24小時才能在所有地方更新。",
     "Your profile picture" : "您的個人資料圖片",
     "Upload profile picture" : "上傳個人資料圖片",
-    "Choose from Nextcloud Files" : "從 Nextcloud 檔案中選擇",
+    "Choose from {productName} Files" : "從 {productName} 檔案中選擇",
     "Delete picture" : "刪除圖片",
     "The file must be a PNG or JPG" : "該檔案必須是 PNG 或 JPG",
     "Picture provided by original account" : "原始帳戶提供的圖片",

@@ -666,7 +666,7 @@
     "Please note that it can take up to 24 hours for your profile picture to be updated everywhere." : "Palun arvesta, et võib kuluda kuni 24 tundi enne, kuni sinu uus tunnuspilt on kõikjal uuendatud.",
     "Your profile picture" : "Sinu tunnuspilt",
     "Upload profile picture" : "Laadi tunnuspilt üles",
-    "Choose from Nextcloud Files" : "Vali Nextcloudi failirakendusest",
+    "Choose from {productName} Files" : "Vali {productName}i failirakendusest",
     "Delete picture" : "Kustuta pilt",
     "The file must be a PNG or JPG" : "Fail peab olema png või jpg vormingus",
     "Picture provided by original account" : "Pilt esitatud originaalse konto poolt",

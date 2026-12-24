@@ -13,7 +13,7 @@
 		<NcFormBox>
 			<NcFormBoxSwitch
 				:model-value="profileEnabled"
-				:label="t('settings', 'Nextcloud profile')"
+				:label="t('settings', 'Profile')"
 				:disabled="loading"
 				@update:modelValue="saveEnableProfile" />
 			<NcFormBoxButton

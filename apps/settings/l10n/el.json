@@ -634,7 +634,7 @@
     "Please note that it can take up to 24 hours for your profile picture to be updated everywhere." : "Λάβετε υπόψη ότι ενδέχεται να χρειαστούν έως και 24 ώρες για να ενημερωθεί παντού η εικόνα προφίλ σας.",
     "Your profile picture" : "Η εικόνα προφίλ σας",
     "Upload profile picture" : "Μεταφόρτωση εικόνας προφίλ",
-    "Choose from Nextcloud Files" : "Επιλογή από τα Αρχεία Nextcloud",
+    "Choose from {productName} Files" : "Επιλογή από τα Αρχεία {productName}",
     "Delete picture" : "Διαγραφή εικόνας",
     "The file must be a PNG or JPG" : "Το αρχείο πρέπει να είναι PNG ή JPG",
     "Picture provided by original account" : "Η εικόνα παρέχεται από τον αρχικό λογαριασμό",

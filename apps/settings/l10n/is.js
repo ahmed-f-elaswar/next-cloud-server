@@ -393,7 +393,7 @@ OC.L10N.register(
     "Please note that it can take up to 24 hours for your profile picture to be updated everywhere." : "Athugaðu að það getur tekið allt að 24 klukkustundir fyrir auðkennismyndina þína að uppfærast allsstaðar.",
     "Your profile picture" : "Auðkennismyndin þín",
     "Upload profile picture" : "Senda inn auðkennismynd",
-    "Choose from Nextcloud Files" : "Velja úr Nextcloud-skrám",
+    "Choose from {productName} Files" : "Velja úr {productName}-skrám",
     "Delete picture" : "Eyða mynd",
     "The file must be a PNG or JPG" : "Skráin verður að vera PNG eða JPG",
     "Picture provided by original account" : "Mynd frá upprunalegum aðgangi",

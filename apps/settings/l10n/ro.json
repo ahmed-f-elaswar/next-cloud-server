@@ -650,7 +650,7 @@
     "Please note that it can take up to 24 hours for your profile picture to be updated everywhere." : "Reține că actualizarea imaginii de profil peste tot poate dura până la 24 de ore.",
     "Your profile picture" : "Imaginea ta de profil",
     "Upload profile picture" : "Încarcă o imagine de profil",
-    "Choose from Nextcloud Files" : "Alege din Fișiere Nextcloud",
+    "Choose from {productName} Files" : "Alege din Fișiere {productName}",
     "Delete picture" : "Șterge imaginea",
     "The file must be a PNG or JPG" : "Fișierul trebuie să fie PNG sau JPG",
     "Picture provided by original account" : "Imagine furnizată de contul original",

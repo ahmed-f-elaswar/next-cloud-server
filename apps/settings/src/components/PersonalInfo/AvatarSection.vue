@@ -47,7 +47,7 @@
 							</template>
 						</NcFormBoxButton>
 						<NcFormBoxButton
-							:label="t('settings', 'Choose from Nextcloud Files')"
+							:label="t('settings', 'Choose from {productName} Files', { productName: instanceName })"
 							@click="openFilePicker">
 							<template #icon>
 								<Folder :size="20" />
@@ -135,6 +135,8 @@ export default {
 		return {
 			avatar: { ...avatar, readable: NAME_READABLE_ENUM[avatar.name] },
 			avatarChangeSupported,
+			// The instance name (PeerMind) names the Files of this server.
+			instanceName: window.OC.theme.name,
 			profileEnabledGlobally,
 			showCropper: false,
 			loading: false,

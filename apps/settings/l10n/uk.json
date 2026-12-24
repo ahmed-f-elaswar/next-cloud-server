@@ -623,7 +623,7 @@
     "Please note that it can take up to 24 hours for your profile picture to be updated everywhere." : "Зауважте, що повсюдне оновлення зображення профілю може зайняти до 24 годин.",
     "Your profile picture" : "Ваше зображення профілю",
     "Upload profile picture" : "Завантажте зображення профілю",
-    "Choose from Nextcloud Files" : "Вибрати з файлів у Nextcloud",
+    "Choose from {productName} Files" : "Вибрати з файлів у {productName}",
     "Delete picture" : "Вилучити зображення",
     "The file must be a PNG or JPG" : "Файл у форматі PNG або JPG",
     "Picture provided by original account" : "Картинка надана оригінальним обліковим записом",

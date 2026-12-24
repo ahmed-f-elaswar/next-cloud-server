@@ -512,7 +512,7 @@ OC.L10N.register(
     "Please note that it can take up to 24 hours for your profile picture to be updated everywhere." : "Имајте предвид дека може да потрае до 24 часа за да се ажурира аватарот насекаде.",
     "Your profile picture" : "Ваша фотографија на профилот",
     "Upload profile picture" : "Прикачи фотографија на профилот",
-    "Choose from Nextcloud Files" : "Избери од датотеките",
+    "Choose from {productName} Files" : "Избери од датотеките",
     "Delete picture" : "Избриши слика",
     "The file must be a PNG or JPG" : "Датотеката мора да биде PNG или JPG",
     "Picture provided by original account" : "Слика обезбедена од оригинална сметка",

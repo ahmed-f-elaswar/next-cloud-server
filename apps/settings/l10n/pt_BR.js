@@ -668,7 +668,7 @@ OC.L10N.register(
     "Please note that it can take up to 24 hours for your profile picture to be updated everywhere." : "Observe que pode levar até 24 horas para que sua foto de perfil seja atualizada em todos os lugares.",
     "Your profile picture" : "Sua foto de perfil",
     "Upload profile picture" : "Fazer upload da foto do perfil",
-    "Choose from Nextcloud Files" : "Escolha a partir do Nextcloud Arquivos",
+    "Choose from {productName} Files" : "Escolha a partir do {productName} Arquivos",
     "Delete picture" : "Excluir foto",
     "The file must be a PNG or JPG" : "O arquivo deve ser um PNG ou JPG",
     "Picture provided by original account" : "Imagem fornecida pela conta original",
