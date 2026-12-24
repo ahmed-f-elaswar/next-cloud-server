@@ -177,7 +177,8 @@ export default {
 	setup() {
 		return {
 			t,
-			productName: window.OC.theme.productName,
+			// The instance name (PeerMind), not the software name: it is this server.
+			productName: window.OC.theme.name,
 		}
 	},
 
